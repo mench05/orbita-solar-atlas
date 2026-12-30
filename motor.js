@@ -1,10 +1,10 @@
 import * as T from 'three'
 const $=s=>document.querySelector(s)
 const worlds=[
- ['Luna','moon','Satélite natural','Nuestro satélite natural y el único mundo fuera de la Tierra que hemos pisado.','3 475','1,62','Huella de impactos','Sin viento ni lluvia que los erosionen, los cráteres conservan miles de millones de años de historia. Las zonas oscuras son llanuras de lava solidificada.'],
- ['Marte','mars','Planeta rocoso','Un mundo de polvo rojizo, volcanes gigantes y antiguos cauces de agua.','6 779','3,71','El planeta rojo','El óxido de hierro da su color al polvo de Marte. Las tormentas pueden levantarlo hasta cubrir casi todo el planeta durante semanas.'],
- ['Júpiter','jupiter','Gigante gaseoso','El planeta más grande del sistema solar, envuelto en bandas de nubes turbulentas.','139 820','24,79','Vientos opuestos','Las franjas claras y oscuras siguen corrientes de aire que viajan en direcciones opuestas. En sus bordes se forman enormes remolinos.'],
- ['Saturno','saturn','Gigante gaseoso','Un gigante de hidrógeno y helio rodeado por un extenso sistema de anillos de hielo.','116 460','10,44','Un disco de hielo','Los anillos reúnen incontables fragmentos de hielo y roca. Las partículas más cercanas a Saturno completan su órbita más deprisa que las exteriores.']
+ ['Moon','moon','Natural satellite','Our natural satellite and the only world beyond Earth that humans have set foot on.','3,475','1.62','A cratered past','With no wind or rain to wear them away, the craters preserve billions of years of history. The dark regions are plains of solidified lava.'],
+ ['Mars','mars','Rocky planet','A dusty red world of giant volcanoes and ancient riverbeds.','6,779','3.71','The red planet','Iron oxide gives Mars its color. Storms can lift dust high enough to envelop almost the entire planet for weeks.'],
+ ['Jupiter','jupiter','Gas giant','The largest planet in the solar system, wrapped in bands of turbulent clouds.','139,820','24.79','Opposing winds','Bright and dark bands follow air currents flowing in opposite directions. Huge swirls form along their boundaries.'],
+ ['Saturn','saturn','Gas giant','A giant of hydrogen and helium surrounded by an extensive system of icy rings.','116,460','10.44','A disk of ice','The rings contain countless fragments of ice and rock. Particles closer to Saturn complete their orbits faster than those farther out.']
 ]
 const maps=window.worldMaps||worlds.map(w=>'assets/2k_'+w[1]+'.jpg')
 const renderer=new T.WebGLRenderer({canvas:$('#space'),alpha:true,antialias:true})
@@ -114,7 +114,7 @@ function select(i){
  $('h1').style.fontSize=name.length>5&&!mobile?'min(8.5vw,15vh)':''
  $('#type').textContent=type
  $('#description').textContent=desc
- $('#stats').innerHTML='<div><small>DIÁMETRO</small><strong>'+d+' km</strong></div><div><small>GRAVEDAD</small><strong>'+g+' m/s²</strong></div>'
+ $('#stats').innerHTML='<div><small>DIAMETER</small><strong>'+d+' km</strong></div><div><small>GRAVITY</small><strong>'+g+' m/s²</strong></div>'
  $('#number').textContent='0'+(current+1)
  $('#detail .tag').textContent=name
  $('#detail h2').textContent=title
@@ -130,10 +130,10 @@ $('#info').onclick=()=>modal.showModal()
 $('#close').onclick=()=>modal.close()
 $('#full').hidden=!document.fullscreenEnabled
 $('#full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()
-document.onfullscreenchange=()=>$('#full').ariaLabel=document.fullscreenElement?'Salir de pantalla completa':'Pantalla completa'
+document.onfullscreenchange=()=>$('#full').ariaLabel=document.fullscreenElement?'Exit full screen':'Enter full screen'
 function pauseUI(){
  const b=$('#pause')
- b.title=b.ariaLabel=paused?'Reanudar animación':'Pausar animación'
+ b.title=b.ariaLabel=paused?'Resume animation':'Pause animation'
  b.innerHTML=paused?'<svg><path d="M7 5v14l12-7z" fill="currentColor"/></svg>':'<svg><path d="M9 6v12m6-12v12" stroke-width="3"/></svg>'
 }
 $('#pause').onclick=()=>{paused=!paused;pauseUI()}

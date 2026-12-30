@@ -1,22 +1,22 @@
-# Órbita · Atlas del sistema solar
+# Orbita · Solar System Atlas
 
-Explora modelos tridimensionales interactivos de la Luna, Marte, Júpiter y Saturno. Arrastra para girar, acerca con la rueda o dos dedos y navega con las flechas del teclado.
+Explore interactive 3D models of the Moon, Mars, Jupiter, and Saturn. Drag to rotate, zoom with the scroll wheel or two fingers, and navigate with the arrow keys.
 
 ## GitHub Pages
 
-El sitio es estático y está listo para publicarse desde la raíz del repositorio. No necesita instalar dependencias ni ejecutar un paso de compilación para funcionar: `index.html`, `orbita.js`, `arte.css` y los recursos locales se sirven directamente.
+This static site is ready to publish from the repository root. It needs no dependency installation or build step to run: `index.html`, `orbita.js`, `arte.css`, and the local assets are served directly.
 
-Para probarlo localmente, ejecuta `python3 -m http.server 8000` desde esta carpeta y abre http://localhost:8000.
+To run it locally, use `python3 -m http.server 8000` from this folder and open http://localhost:8000.
 
-## Edición
+## Editing
 
-Edita `motor.js` para cambiar la escena y `arte.css` para el diseño. Con Node.js y Python 3 instalados, ejecuta `npm install` y `npm run build` para regenerar `orbita.js` y crear la edición autónoma `Orbita.html` en la carpeta superior.
+Edit `motor.js` to change the scene and `arte.css` to change the design. With Node.js and Python 3 installed, run `npm install` and `npm run build` to regenerate `orbita.js` and create the standalone `Orbita.html` in the parent folder.
 
-## Créditos y licencias
+## Credits and licenses
 
-- Texturas de [Solar System Scope](https://www.solarsystemscope.com/textures/), mapas en color y anillos, licenciados bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Se han proyectado sobre geometrías y ajustado su iluminación.
-- Relieve lunar basado en [NASA Scientific Visualization Studio, CGI Moon Kit](https://svs.gsfc.nasa.gov/4720/), LRO LOLA, ldem_16_uint.tif normalizado y convertido a JPEG para simular el relieve. La altura visual se ha exagerado.
-- Three.js r180, MIT; Manrope, SIL Open Font License. Las licencias están incluidas en `LICENSE-three.txt` y `LICENSE-manrope.txt`.
-- Referencias de Three.js consultadas para la escena y el movimiento: [puntos dinámicos](https://threejs.org/examples/#webgl_points_dynamic), [atributos personalizados](https://threejs.org/examples/#webgl_custom_attributes_points) y [ondas](https://threejs.org/examples/#webgl_points_waves).
+- Textures from [Solar System Scope](https://www.solarsystemscope.com/textures/), including color maps and rings, are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). They have been projected onto geometries and their lighting adjusted.
+- Lunar relief is based on [NASA Scientific Visualization Studio, CGI Moon Kit](https://svs.gsfc.nasa.gov/4720/), LRO LOLA, ldem_16_uint.tif normalized and converted to JPEG to simulate relief. The visual height is exaggerated.
+- Three.js r180, MIT; Manrope, SIL Open Font License. The licenses are included in `LICENSE-three.txt` and `LICENSE-manrope.txt`.
+- Three.js references consulted for the scene and motion: [dynamic points](https://threejs.org/examples/#webgl_points_dynamic), [custom attributes](https://threejs.org/examples/#webgl_custom_attributes_points), and [waves](https://threejs.org/examples/#webgl_points_waves).
 
-La representación es artística: las órbitas son decorativas y las dimensiones relativas, velocidades, diámetros medios y aceleraciones gravitatorias no son una simulación física; algunas magnitudes son aproximadas.
+This is an artistic representation: orbits are decorative, and relative sizes, speeds, mean diameters, and gravitational accelerations are not a physical simulation; some values are approximate.
