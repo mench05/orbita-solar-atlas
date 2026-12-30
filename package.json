@@ -1,0 +1,7 @@
+{
+ "name":"orbita-solar-atlas",
+ "private":true,
+ "scripts":{"build":"esbuild motor.js --bundle --minify --outfile=orbita.js && python3 standalone.py"},
+ "dependencies":{"three":"0.180.0"},
+ "devDependencies":{"esbuild":"^0.25.0"}
+}

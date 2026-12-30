@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>Órbita — Atlas del sistema solar</title><link rel="stylesheet" href="arte.css"></head>
+<body>
+<canvas id="sky"></canvas>
+<canvas id="space" aria-label="Modelo tridimensional interactivo"></canvas>
+<header>
+<div class="brand"><svg viewBox="0 0 46 40" fill="none" stroke="currentColor" stroke-width="2.5"><ellipse cx="23" cy="20" rx="20" ry="8" transform="rotate(-28 23 20)"/><circle cx="23" cy="20" r="5" fill="currentColor" stroke="none"/><circle cx="40" cy="12" r="2.5" fill="currentColor" stroke="none"/></svg>ÓRBITA</div>
+<div class="tools">
+<button id="pause" aria-label="Pausar animación"><svg><path d="M9 6v12m6-12v12" stroke-width="3"/></svg></button>
+<button id="full" aria-label="Pantalla completa"><svg><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+<button id="info" aria-label="Información"><svg><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></svg></button>
+</div></header>
+<main aria-live="polite">
+<div class="tag" id="type"></div><h1></h1>
+<p id="description"></p><div id="stats"></div>
+<button id="explore">Explorar en 3D <svg><path d="M5 19 19 5M6 5h13v13"/></svg></button>
+</main>
+<div id="detail" hidden><div class="tag"></div><h2></h2><p></p><label>Ángulo de luz<input aria-label="Ángulo de luz" type="range" min="-85" max="85" value="-72"></label><button id="back">← &nbsp; Volver al atlas</button></div>
+<footer>
+<div class="controls"><button aria-label="Anterior" id="prev"><svg><path d="M20 12H4m7-7-7 7 7 7"/></svg></button><button aria-label="Siguiente" id="next"><svg><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button><span id="number"></span><i></i>04</div>
+<nav aria-label="Cuerpos celestes"></nav>
+<div class="hint"><svg><rect x="5" y="2" width="14" height="20" rx="7"/><path d="M12 6v4"/></svg>Arrastra para girar</div>
+</footer>
+<dialog><button id="close" aria-label="Cerrar">×</button><div class="tag">ÓRBITA</div><h2>Atlas del sistema solar</h2><p>Arrastra para girar cada modelo. Usa la rueda o dos dedos para acercarte. Cambia de mundo con las flechas del teclado y pulsa Esc para volver.</p><p>Representación artística en Three.js. Los tamaños, las órbitas y los tiempos de rotación no están a escala.</p><p>Texturas adaptadas de <a href="https://www.solarsystemscope.com/textures/">Solar System Scope</a> bajo <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Relieve lunar de <a href="https://svs.gsfc.nasa.gov/4720/">NASA SVS / LRO</a>.</p></dialog>
+<script src="orbita.js"></script></body></html>
